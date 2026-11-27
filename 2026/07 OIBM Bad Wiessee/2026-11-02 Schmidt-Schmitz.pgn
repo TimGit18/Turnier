@@ -1,0 +1,16 @@
+[Event "OIBM Bad Wiessee"]
+[Site "?"]
+[Date "2026.11.03"]
+[Round "3"]
+[White "Schmidt, Kevin"]
+[Black "Schmitz, Tim"]
+[Result "1-0"]
+[Annotator "Tim Schmitz"]
+[ECO "B51"]
+[WhiteElo "2019"]
+[BlackElo "1879"]
+[PlyCount "87"]
+[SourceVersionDate "2026.11.03"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. O-O a6 5. Bd3 Ngf6 6. c3 e6 7. Bc2 Be7 8. d4 O-O (8... b5 $1) 9. a4 $5 b6 10. Re1 Re8 $6 11. h3 Bb7 12. Bf4 b5 13. Bh2 Qb6 14. Nbd2 Rac8 $2 (14... cxd4 15. cxd4 Nf8 $11) 15. axb5 axb5 16. e5 dxe5 17. dxe5 Nd5 18. Ne4 c4 19. Nd6 Bxd6 20. Bxh7+ $6 Kf8 $2 (20... Kxh7 21. Ng5+ Kg6 22. h4 Nxe5 23. Bxe5 Bxe5 24. Rxe5) 21. exd6 $16 N5f6 22. Bc2 Rc5 23. Ne5 Rd5 $4 24. Nxd7+ $6 (24. Qh5 $3 Nxh5 25. Nxd7+ Kg8 26. Nxb6) 24... Nxd7 25. Qe2 Rg5 26. Be4 Nf6 27. Bxb7 Qxb7 28. f3 Nd5 29. Qf2 Qb6 30. Ra7 Qxf2+ 31. Kxf2 Rd8 32. Rb7 Nf6 33. Re5 Rxe5 34. Bxe5 Nd7 35. Bd4 e5 36. Be3 Ke8 37. Rxb5 Rb8 38. Rxb8+ Nxb8 39. f4 Nc6 40. Kf3 Kd7 41. Ke4 Kxd6 42. fxe5+ Ke6 43. Bf4 g6 44. g4 1-0
+

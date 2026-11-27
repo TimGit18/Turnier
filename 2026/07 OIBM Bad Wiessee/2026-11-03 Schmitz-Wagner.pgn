@@ -1,0 +1,17 @@
+[Event "OIBM Bad Wiessee"]
+[Site "?"]
+[Date "2026.11.04"]
+[Round "4"]
+[White "Schmitz, Tim"]
+[Black "Wagner, Lukas"]
+[Result "0-1"]
+[Annotator "Tim Schmitz"]
+[ECO "B15"]
+[WhiteElo "1879"]
+[BlackElo "2111"]
+[PlyCount "44"]
+[GameId "2372871583965269"]
+[SourceVersionDate "2026.11.04"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 Na6 8. Ne2 O-O 9. Qc2 h5 10. Be3 Re8 11. O-O-O b5 12. Nf4 $6 (12. d5 $1) 12... Bg4 13. Rde1 Qa5 14. h3 Bd7 15. Qb1 $4 (15. a3) 15... c5 16. Nxh5 $2 b4 17. Bxa6 $4 (17. Bc4 $1) 17... Qxa6 18. dxc5 Re5 19. Ng3 bxc3 20. b4 Qa3+ 21. Kd1 c2+ 22. Qxc2 Ba4 0-1
+
